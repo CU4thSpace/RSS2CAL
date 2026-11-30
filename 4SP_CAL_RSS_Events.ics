@@ -2,11 +2,43 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/02/circa-in-tangible.html\n\nCritical Materiality Mediation Series\n\nDecember 2\, 2026\, 10 a.m. - 1 p.m.
+DTEND:20261202T180000Z
+DTSTART:20261202T150000Z
+SUMMARY:Circa (In)tangible
+UID:e0b17022-03b5-4855-9670-8e9c25963b20@e0b1.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/02/circa-in-tangible.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/03/traces-of-being.html\n\nCritical Materiality Mediation Series\n\nDecember 3\, 2026\, 1 p.m. - 4:30 p.m.
+DTEND:20261203T213000Z
+DTSTART:20261203T180000Z
+SUMMARY:Traces of Being
+UID:42c32183-456d-441c-85f1-e9c3484fd5d3@42c3.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/03/traces-of-being.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/09/regional-realities.html\n\nRegional Realities: a Film Screening with QUESCREN\n\nDecember 9\, 2026\, 1 p.m. - 3 p.m.
+DTEND:20261209T200000Z
+DTSTART:20261209T180000Z
+SUMMARY:From Arrival to Belonging
+UID:990baa44-a4a4-432b-993e-b13953f37b84@990b.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/09/regional-realities.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html\n\n\nDecember 7\, 2026\, 1 p.m. - 2:30 p.m.
+DTEND:20261207T193000Z
+DTSTART:20261207T180000Z
+SUMMARY:Talking Shop: AI in Marketing Pitch Tank
+UID:e5aeb976-8477-473e-98e3-40cab22ed503@e5ae.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html\n\nDecoding Age Verification in the Digital Era - Book Launch \n\nDecember 10\, 2026\, 11 a.m. - 1 p.m.
 DTEND:20261210T180000Z
 DTSTART:20261210T160000Z
 SUMMARY:Safe or Secure?
-UID:ca207cc8-d1c5-4c95-8d3e-563bbe61085a@ca20.org
+UID:caf0234f-52fe-47cc-8771-07cc1741fd75@caf0.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html
 END:VEVENT
 BEGIN:VEVENT
@@ -14,7 +46,7 @@ DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices
 DTEND:20261208T220000Z
 DTSTART:20261208T200000Z
 SUMMARY:Knowledge Politics
-UID:32ac2171-1456-4ddd-8541-7cad7e419dae@32ac.org
+UID:84110828-333e-412e-9494-5cc074bc4681@8411.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/08/knowledge-politics.html
 END:VEVENT
 BEGIN:VEVENT
@@ -22,47 +54,15 @@ DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices
 DTEND:20261210T220000Z
 DTSTART:20261210T200000Z
 SUMMARY:From Prompt to Sound: Where Does the Musician Go?
-UID:62007ebb-95fd-43ae-bda2-6bf44256205e@6200.org
+UID:a6b9f1a8-e960-444e-98b3-5abb9db910a1@a6b9.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/from-prompt-to-sound.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/09/regional-realities.html\n\nRegional Realities: a Film Screening with QUESCREN\n\nDecember 9\, 2026\, 1 p.m. - 3 p.m.
-DTEND:20261209T200000Z
-DTSTART:20261209T180000Z
-SUMMARY:From Arrival to Belonging
-UID:a5ca7525-194f-4bef-9a80-90465691a854@a5ca.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/09/regional-realities.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/11/meaningful-work-in-age-of-ai.html\n\nPromises and Pitfalls\n\nDecember 11\, 2026\, 2 p.m. - 4 p.m.
 DTEND:20261211T210000Z
 DTSTART:20261211T190000Z
 SUMMARY:Meaningful Work in the Age of AI
-UID:e8fa2913-ff6e-4c61-b8d5-f411d3bef935@e8fa.org
+UID:c13167ee-0f95-4497-8803-8e93c392c810@c131.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/11/meaningful-work-in-age-of-ai.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/02/circa-in-tangible.html\n\nCritical Materiality Mediation Series\n\nDecember 2\, 2026\, 10 a.m. - 1 p.m.
-DTEND:20261202T180000Z
-DTSTART:20261202T150000Z
-SUMMARY:Circa (In)tangible
-UID:2083e96f-28e6-40b7-802b-ee4f4cd5f6e0@2083.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/02/circa-in-tangible.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html\n\n\nDecember 7\, 2026\, 1 p.m. - 2:30 p.m.
-DTEND:20261207T193000Z
-DTSTART:20261207T180000Z
-SUMMARY:Talking Shop: AI in Marketing Pitch Tank
-UID:90a2d9c9-ac70-4679-9939-0ca893fbfc1a@90a2.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/03/traces-of-being.html\n\nCritical Materiality Mediation Series\n\nDecember 3\, 2026\, 1 p.m. - 4:30 p.m.
-DTEND:20261203T213000Z
-DTSTART:20261203T180000Z
-SUMMARY:Traces of Being
-UID:fd4881b5-5aaf-4fd7-ad4d-a42f4bf6d370@fd48.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/03/traces-of-being.html
 END:VEVENT
 END:VCALENDAR
