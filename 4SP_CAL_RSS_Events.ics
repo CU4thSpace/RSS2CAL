@@ -2,11 +2,27 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html\n\nDecoding Age Verification in the Digital Era - Book Launch \n\nDecember 10\, 2026\, 11 a.m. - 1 p.m.
+DTEND:20261210T180000Z
+DTSTART:20261210T160000Z
+SUMMARY:Safe or Secure?
+UID:6b75c7a8-0706-4b9b-94ca-bd4532dbdbff@6b75.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html\n\n\nDecember 7\, 2026\, 1 p.m. - 2:30 p.m.
+DTEND:20261207T193000Z
+DTSTART:20261207T180000Z
+SUMMARY:Talking Shop: AI in Marketing Pitch Tank
+UID:a0c969a7-95f5-46c9-8a7a-e8217508d944@a0c9.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/11/meaningful-work-in-age-of-ai.html\n\nPromises and Pitfalls\n\nDecember 11\, 2026\, 2 p.m. - 4 p.m.
 DTEND:20261211T210000Z
 DTSTART:20261211T190000Z
 SUMMARY:Meaningful Work in the Age of AI
-UID:8d185018-017c-4bec-bda9-eebd46ef4249@8d18.org
+UID:25118fdd-c484-488c-a6f8-c74539202665@2511.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/11/meaningful-work-in-age-of-ai.html
 END:VEVENT
 BEGIN:VEVENT
@@ -14,23 +30,15 @@ DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices
 DTEND:20261209T200000Z
 DTSTART:20261209T180000Z
 SUMMARY:From Arrival to Belonging
-UID:7bff4c73-a7ff-43ec-b1c0-ee798513c372@7bff.org
+UID:1ef02a01-1c25-4ec6-a77c-961aac447cbb@1ef0.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/09/regional-realities.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html\n\nDecoding Age Verification in the Digital Era - Book Launch \n\nDecember 10\, 2026\, 11 a.m. - 1 p.m.
-DTEND:20261210T180000Z
-DTSTART:20261210T160000Z
-SUMMARY:Safe or Secure?
-UID:1c51187d-ace8-42a4-a1aa-3c7cbc10c913@1c51.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/08/knowledge-politics.html\n\nAcademic freedom and institutional neutrality in an age of culture wars\n\nDecember 8\, 2026\, 3 p.m. - 5 p.m.An in-depth discussion on the politics of knowledge production and the responsibilities of academic institutions amid shifting expectations and intensifying public scrutiny.
 DTEND:20261208T220000Z
 DTSTART:20261208T200000Z
 SUMMARY:Knowledge Politics
-UID:8632bcd7-c4af-4598-a82d-db8006a745c4@8632.org
+UID:790c3682-c318-4b63-b07f-aa768c89a3ae@790c.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/08/knowledge-politics.html
 END:VEVENT
 BEGIN:VEVENT
@@ -38,15 +46,23 @@ DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices
 DTEND:20261210T220000Z
 DTSTART:20261210T200000Z
 SUMMARY:From Prompt to Sound: Where Does the Musician Go?
-UID:412d2595-594d-4640-97bf-6715e6f88406@412d.org
+UID:02de4750-c129-4f58-a36a-7fdd6eb407d2@02de.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/from-prompt-to-sound.html
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html\n\n\nDecember 7\, 2026\, 1 p.m. - 2:30 p.m.
-DTEND:20261207T193000Z
-DTSTART:20261207T180000Z
-SUMMARY:Talking Shop: AI in Marketing Pitch Tank
-UID:341a9ec3-fa0c-4fc7-b87b-49ba24f4f021@341a.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/07/ai-in-marketing-pitch-tank.html
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/artsci/loyola-college/2027/03/10/careers-in-sustainability-panel-discussion.html\n\nMarch 10\, 2027\, 2 p.m. - 4 p.m.
+DTEND:20270310T210000Z
+DTSTART:20270310T190000Z
+SUMMARY:Careers in sustainability panel discussion
+UID:f57181cb-a932-47be-adcf-208d11c25daa@f571.org
+URL:http://www.concordia.ca/content/shared/en/events/artsci/loyola-college/2027/03/10/careers-in-sustainability-panel-discussion.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html\n\n\nJanuary 15\, 2027\, 10 a.m. - 12 p.m.
+DTEND:20270115T170000Z
+DTSTART:20270115T150000Z
+SUMMARY:We Belong at Cégep: Intercollegiate Indigenous Student Gathering
+UID:5807075b-ac32-4434-b7bf-22975fc7dd20@5807.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html
 END:VEVENT
 END:VCALENDAR
