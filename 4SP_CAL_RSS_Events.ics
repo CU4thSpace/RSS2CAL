@@ -2,51 +2,35 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html\n\n\nJanuary 15\, 2027\, 10 a.m. - 12 p.m.
-DTEND:20270115T170000Z
-DTSTART:20270115T150000Z
-SUMMARY:We Belong at Cégep: Intercollegiate Indigenous Student Gathering
-UID:422bec4a-cb0c-4bf2-83cc-d400223e27e0@422b.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/11/meaningful-work-in-age-of-ai.html\n\nPromises and Pitfalls\n\nDecember 11\, 2026\, 2 p.m. - 4 p.m.
 DTEND:20261211T210000Z
 DTSTART:20261211T190000Z
 SUMMARY:Meaningful Work in the Age of AI
-UID:fefa182d-5974-4746-b710-5be374ec3291@fefa.org
+UID:b850dd52-bad3-49aa-a441-b07228757515@b850.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/11/meaningful-work-in-age-of-ai.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/from-prompt-to-sound.html\n\nCTRL + AI - Vibe coding\, generative instruments and the author's perception\n\nDecember 10\, 2026\, 3 p.m. - 5 p.m.
-DTEND:20261210T220000Z
-DTSTART:20261210T200000Z
-SUMMARY:From Prompt to Sound: Where Does the Musician Go?
-UID:7734c4e8-760b-4b30-acd6-e8b836930ff9@7734.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/from-prompt-to-sound.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html\n\nThe Power of Indigenous Storytelling\n\nJanuary 20\, 2027\, 11 a.m. - 1 p.m.
 DTEND:20270120T180000Z
 DTSTART:20270120T160000Z
 SUMMARY:Ratikaratónhkhwa: They Tell Stories
-UID:c5ec68bd-9541-4d4c-a583-d6e264312219@c5ec.org
+UID:ffdff495-d889-4019-9608-73bcef0bdbed@ffdf.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html\n\n\nJanuary 15\, 2027\, 10 a.m. - 12 p.m.
+DTEND:20270115T170000Z
+DTSTART:20270115T150000Z
+SUMMARY:We Belong at Cégep: Intercollegiate Indigenous Student Gathering
+UID:63a04138-48fe-495d-b592-9b4eb528936e@63a0.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/artsci/loyola-college/2027/03/10/careers-in-sustainability-panel-discussion.html\n\nMarch 10\, 2027\, 2 p.m. - 4 p.m.
 DTEND:20270310T210000Z
 DTSTART:20270310T190000Z
 SUMMARY:Careers in sustainability panel discussion
-UID:8aca14cf-7704-4a41-aab7-d46dbd9f95e1@8aca.org
+UID:a342aecb-e672-4fd0-92f0-fbff05f8fd28@a342.org
 URL:http://www.concordia.ca/content/shared/en/events/artsci/loyola-college/2027/03/10/careers-in-sustainability-panel-discussion.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html\n\nDecoding Age Verification in the Digital Era - Book Launch \n\nDecember 10\, 2026\, 11 a.m. - 1 p.m.
-DTEND:20261210T180000Z
-DTSTART:20261210T160000Z
-SUMMARY:Safe or Secure?
-UID:edfebcc3-93d0-41b1-8375-0c53e6ee10cd@edfe.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2026/12/10/safe-or-secure.html
 END:VEVENT
 END:VCALENDAR
