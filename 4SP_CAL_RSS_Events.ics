@@ -2,27 +2,27 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html\n\nThe Power of Indigenous Storytelling\n\nJanuary 20\, 2027\, 11 a.m. - 1 p.m.
-DTEND:20270120T180000Z
-DTSTART:20270120T160000Z
-SUMMARY:Ratikaratónhkhwa: They Tell Stories
-UID:106ebe43-5eab-4303-b1c8-66eb6906bf8d@106e.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html\n\n\nJanuary 15\, 2027\, 10 a.m. - 12 p.m.
 DTEND:20270115T170000Z
 DTSTART:20270115T150000Z
 SUMMARY:We Belong at Cégep: Intercollegiate Indigenous Student Gathering
-UID:f37f808e-c04a-4e3a-a8cb-d1a3ff2d2706@f37f.org
+UID:e56edf40-3b98-4989-ba66-9e55aa29125e@e56e.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html\n\nThe Power of Indigenous Storytelling\n\nJanuary 20\, 2027\, 11 a.m. - 1 p.m.
+DTEND:20270120T180000Z
+DTSTART:20270120T160000Z
+SUMMARY:Ratikaratónhkhwa: They Tell Stories
+UID:651e60f5-92ed-4836-a900-41a79b3cf569@651e.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/artsci/loyola-college/2027/03/10/careers-in-sustainability-panel-discussion.html\n\nMarch 10\, 2027\, 2 p.m. - 4 p.m.
 DTEND:20270310T210000Z
 DTSTART:20270310T190000Z
 SUMMARY:Careers in sustainability panel discussion
-UID:1c220697-70cd-49b4-bf39-799dae5ba20e@1c22.org
+UID:acc4f088-5d30-4556-a20e-c159a98a3ac2@acc4.org
 URL:http://www.concordia.ca/content/shared/en/events/artsci/loyola-college/2027/03/10/careers-in-sustainability-panel-discussion.html
 END:VEVENT
 END:VCALENDAR
