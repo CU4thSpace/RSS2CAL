@@ -2,11 +2,43 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/mapping-current-assessment-landscape.html\n\nPart of Winterfest 2027: Navigating the Changing Landscape of Assessment\n\nFebruary 4\, 2027\, 10:30 a.m. - 12:30 p.m.
+DTEND:20270204T173000Z
+DTSTART:20270204T153000Z
+SUMMARY:Mapping the Current Assessment Landscape at Concordia
+UID:2249dc44-0de4-43dd-9970-6523cf2227ec@2249.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/mapping-current-assessment-landscape.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/22/living-questions.html\n\nData\, privacy\, research and the promise of better outcomes\n\nJanuary 22\, 2027\, 11 a.m. - 5 p.m.
+DTEND:20270122T220000Z
+DTSTART:20270122T160000Z
+SUMMARY:Living Questions: How Much is Too Much?
+UID:837f779e-fe73-4b95-9b04-2473ae0afa99@837f.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/22/living-questions.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/conversation-with-faculty-interest-groups.html\n\nPart of Winterfest 2027: Navigating the Changing Landscape of Assessment\n\nFebruary 4\, 2027\, 3:30 p.m. - 4:30 p.m.
+DTEND:20270204T213000Z
+DTSTART:20270204T203000Z
+SUMMARY:A Conversation on Assessment with Concordia&apos\;s Faculty Interest Groups
+UID:a06fa397-76d8-48bb-a6f9-0186964c66fe@a06f.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/conversation-with-faculty-interest-groups.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/18/faculty-led-assessment-strategy.html\n\nPart of Winterfest 2027: Navigating the Changing Landscape of Assessment\n\nFebruary 18\, 2027\, 10:30 a.m. - 5:30 p.m.
+DTEND:20270218T223000Z
+DTSTART:20270218T153000Z
+SUMMARY:Faculty-Led Assessment Strategy Exchange
+UID:ac0d6591-d11e-4140-b87a-33ee041d717b@ac0d.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/18/faculty-led-assessment-strategy.html
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/14/upholding-narratives.html\n\nUnveiling Equity Series\n\nJanuary 14\, 2027\, 12 p.m. - 2 p.m.
 DTEND:20270114T190000Z
 DTSTART:20270114T170000Z
 SUMMARY:Upholding People&apos\;s Narratives Against Erasure
-UID:9b363e85-176d-433b-86b1-bfe56506b50d@9b36.org
+UID:a55dc2eb-7b6c-402f-9c01-575b8fa6674c@a55d.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/14/upholding-narratives.html
 END:VEVENT
 BEGIN:VEVENT
@@ -14,55 +46,31 @@ DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices
 DTEND:20270303T223000Z
 DTSTART:20270303T153000Z
 SUMMARY:World Wildlife Day: Building a Career in Wildlife Conservation
-UID:4b542c7b-edc5-4fbd-a3aa-fa63e147c19a@4b54.org
+UID:aa83cfea-d259-4499-897c-8ffe97db05f6@aa83.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/03/03/world-wildlife-day.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/22/living-questions.html\n\nData\, privacy\, research and the promise of better outcomes\n\nJanuary 22\, 2027\, 11 a.m. - 5 p.m.
-DTEND:20270122T220000Z
-DTSTART:20270122T160000Z
-SUMMARY:Living Questions: How Much is Too Much?
-UID:25faab1e-7194-4975-86b6-6df50414de02@25fa.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/22/living-questions.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/18/faculty-led-assessment-strategy.html\n\nPart of Winterfest 2027: Navigating the Changing Landscape of Assessment\n\nFebruary 18\, 2027\, 10:30 a.m. - 5:30 p.m.
-DTEND:20270218T223000Z
-DTSTART:20270218T153000Z
-SUMMARY:Faculty-Led Assessment Strategy Exchange
-UID:cafe36f5-e239-4d69-889d-03d411801e19@cafe.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/18/faculty-led-assessment-strategy.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/mapping-current-assessment-landscape.html\n\nPart of Winterfest 2027: Navigating the Changing Landscape of Assessment\n\nFebruary 4\, 2027\, 10:30 a.m. - 12:30 p.m.
-DTEND:20270204T173000Z
-DTSTART:20270204T153000Z
-SUMMARY:Mapping the Current Assessment Landscape at Concordia
-UID:cdb051b9-777e-4eb7-b515-ca18a1ff071d@cdb0.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/mapping-current-assessment-landscape.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/conversation-with-faculty-interest-groups.html\n\nPart of Winterfest 2027: Navigating the Changing Landscape of Assessment\n\nFebruary 4\, 2027\, 3:30 p.m. - 4:30 p.m.
-DTEND:20270204T213000Z
-DTSTART:20270204T203000Z
-SUMMARY:A Conversation on Assessment with Concordia&apos\;s Faculty Interest Groups
-UID:15741ac9-d1cc-45bc-99fe-2e73ca05bcb5@1574.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/02/04/conversation-with-faculty-interest-groups.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html\n\nThe Power of Indigenous Storytelling\n\nJanuary 20\, 2027\, 11 a.m. - 1 p.m.
 DTEND:20270120T180000Z
 DTSTART:20270120T160000Z
 SUMMARY:Ratikaratónhkhwa: They Tell Stories
-UID:4688dd38-7edc-4db4-a1c4-34d96eda96ac@4688.org
+UID:24d6d68f-2284-4ff9-a4f9-92c023105a21@24d6.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/20/ratikaratonhkhwa.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html\n\n\nJanuary 15\, 2027\, 10 a.m. - 12 p.m.
+DTEND:20270115T170000Z
+DTSTART:20270115T150000Z
+SUMMARY:We Belong at Cégep: Intercollegiate Indigenous Student Gathering
+UID:2308128f-48e5-4e33-9ddc-9543f93bbc1e@2308.org
+URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/30/open-house-open-mic.html\n\nwith writers from the Headlight Anthology and the Ivy Literary Journal\n\nJanuary 30\, 2027\, 12:30 p.m. - 3:30 p.m.
 DTEND:20270130T203000Z
 DTSTART:20270130T173000Z
 SUMMARY:Open House\, Open Mic
-UID:0e47f9b5-d96b-49be-94e4-d8906dc6a15f@0e47.org
+UID:b69dd109-1d70-4513-ae9e-75f0db2d6579@b69d.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/30/open-house-open-mic.html
 END:VEVENT
 BEGIN:VEVENT
@@ -70,15 +78,7 @@ DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices
 DTEND:20270113T203000Z
 DTSTART:20270113T180000Z
 SUMMARY:Base the Land on Education
-UID:bfe13d6a-d419-4a2b-9378-973c771f6eb9@bfe1.org
+UID:8a7455a6-fafe-419f-b68e-c685f39e07bf@8a74.org
 URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/13/base-the-land-on-education.html
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Event link: http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html\n\n\nJanuary 15\, 2027\, 10 a.m. - 12 p.m.
-DTEND:20270115T170000Z
-DTSTART:20270115T150000Z
-SUMMARY:We Belong at Cégep: Intercollegiate Indigenous Student Gathering
-UID:ba952647-3404-443b-9dff-21dfd2c15170@ba95.org
-URL:http://www.concordia.ca/content/shared/en/events/offices/provost/fourth-space/2027/01/15/we-belong-at-cegep.html
 END:VEVENT
 END:VCALENDAR
